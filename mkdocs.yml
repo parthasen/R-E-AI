@@ -4,6 +4,7 @@ site_author: Partha Sen
 copyright: '&copy; 2026 Partha Sen &middot; CC BY 4.0 &middot; <a href="https://www.parthasen.net/">parthasen.net</a>'
 theme:
   name: material
+  custom_dir: overrides
   font:
     text: Inter
   palette:

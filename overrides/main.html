@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block announce %}
+R-E-AI &middot; Responsible &amp; Explainable AI, by Partha Sen &middot;
+<a href="https://www.parthasen.net/"><strong>Visit parthasen.net &rarr;</strong></a>
+{% endblock %}
+
+{% block content %}
+{{ super() }}
+<aside class="author-card">
+  <div>
+    <strong>Partha Sen</strong>
+    <span>AI Safety &amp; Explainable AI Decisions</span>
+  </div>
+  <a href="https://www.parthasen.net/">parthasen.net &rarr;</a>
+</aside>
+{% endblock %}
