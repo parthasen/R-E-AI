@@ -1,4 +1,4 @@
-# Responsible AI
+# R-E-AI
 
 An open book by Partha Sen on AI safety and explainable AI decisions. https://www.parthasen.net/
 

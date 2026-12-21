@@ -1,4 +1,4 @@
-# Responsible AI
+# R-E-AI
 
 Partha Sen · AI Safety & Explainable AI Decisions · [parthasen.net](https://www.parthasen.net/)
 
