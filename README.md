@@ -1,6 +1,10 @@
-# Better Prompts, Safer Use
+# Responsible AI
 
-An open guide by Partha Sen. https://www.parthasen.net/
+An open book by Partha Sen on AI safety and explainable AI decisions. https://www.parthasen.net/
+
+Parts are added one at a time, each in its own folder under `docs`.
+
+- Part I: Essentials (`docs/part-1`)
 
 Preview:
 
