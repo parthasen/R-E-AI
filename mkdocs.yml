@@ -1,0 +1,41 @@
+site_name: "Better Prompts, Safer Use"
+site_description: An open guide to AI safety and explainable AI decisions
+site_author: Partha Sen
+copyright: '&copy; 2026 Partha Sen &middot; CC BY 4.0 &middot; <a href="https://www.parthasen.net/">parthasen.net</a>'
+theme:
+  name: material
+  font:
+    text: Inter
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+extra_css:
+  - stylesheets/brand.css
+markdown_extensions:
+  - tables
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+nav:
+  - Home: index.md
+  - "1. How generative AI works, and where it fails": how-ai-works.md
+  - "2. Writing clear prompts": clear-prompts.md
+  - "3. Refining over several rounds": refining.md
+  - "4. AI safety in everyday work": ai-safety.md
+  - "5. Explainable AI decisions": explainable-decisions.md
+  - "6. One-page checklist and glossary": checklist-glossary.md
