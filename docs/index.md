@@ -15,6 +15,21 @@ Better prompts, safer use.
 5. [Explainable AI decisions](part-1/explainable-decisions.md)
 6. [One-page checklist and glossary](part-1/checklist-glossary.md)
 
+## Part II: Governance, risk and security
+
+For people who approve, build or check AI systems. Based on public laws, standards, guidance and research, as of 25 December 2026. Drafted with AI assistance. Not legal advice.
+
+7. [The public frameworks](part-2/foundations.md)
+8. [Responsible AI](part-2/responsible-ai.md)
+9. [Governance](part-2/governance.md)
+10. [Risk](part-2/risk.md)
+11. [Security](part-2/security.md)
+12. [Explainability and evidence](part-2/explainability.md)
+13. [Law](part-2/law-and-standards.md)
+14. [What the research says](part-2/research.md)
+15. [What is asked of organisations](part-2/what-is-asked.md)
+- [Sources](part-2/sources.md)
+
 ---
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

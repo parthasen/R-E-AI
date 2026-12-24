@@ -1,0 +1,17 @@
+# Sources
+
+- [EU AI Act Article 113](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113) and [Commission timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
+- [Cyber Resilience Act reporting](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting)
+- [India AI Governance Guidelines summary](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790801.pdf)
+- [DPDP timeline](https://protectcomply.com/blog/dpdp-rules-2025-timeline/) (secondary)
+- [CERT-In Directions overview](https://assets.kpmg.com/content/dam/kpmg/in/pdf/2022/07/cyber-security-incident-response.pdf) (secondary) and [AI Security Auditing Guidelines](https://www.cert-in.org.in/PDF/AI_Security_Auditing_Guidelines.pdf)
+- [IT Rules amendment](https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf)
+- [RBI AI guidance](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782&Mode=0) and [model risk guidance](https://taxguru.in/rbi/rbi-issues-final-guidance-regulatory-principles-model-risk-management-2026.html) (secondary)
+- [US AI Action Plan](https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf) and [preemption status](https://www.fruggr.io/en/state-ai-law-preemption/) (secondary)
+- [Texas HB 149](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm), [Colorado SB 26-189](https://leg.colorado.gov/bills/sb26-189), [California transparency summary](https://aicomplianceatlas.com/law/california-sb-942), [TAKE IT DOWN Act in force](https://www.wilmerhale.com/en/insights/client-alerts/20260615-the-take-it-down-act-goes-live)
+- [SR 26-2](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm)
+- [NIST AI RMF page](https://www.nist.gov/itl/ai-risk-management-framework) and [ARIA 0.1 report](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.700-2.pdf)
+- [Meta, Agents Rule of Two](https://ai.meta.com/blog/practical-ai-agent-security/)
+- [EchoLeak](https://arxiv.org/html/2509.10540v1), [retrieval attack](https://arxiv.org/abs/2601.07072), [layered defence](https://arxiv.org/abs/2509.14285v1), [reasoning monitor](https://arxiv.org/abs/2505.23575)
+- [Organisational AI governance](https://link.springer.com/10.1007/s43681-022-00143-x), [energy firms](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9018249/), [developer interviews](https://link.springer.com/doi/10.1007/s44163-023-00074-4), [fairness critique](https://link.springer.com/doi/10.1007/s10551-022-05055-8), [hiring analysis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9309597/), [disability](https://api.philpapers.org/rec/TILDFA-2), [drug-trial proposal](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830968), [Cambridge Handbook](https://assets.cambridge.org/97810092/07867/frontmatter/9781009207867_frontmatter.pdf)
+- [OWASP Top 10 for LLM applications](https://genai.owasp.org/llm-top-10/) and [MITRE ATLAS](https://atlas.mitre.org/)
