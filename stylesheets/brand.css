@@ -1,0 +1,17 @@
+:root {
+  --md-primary-fg-color: #0f1b38;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #2f6fed;
+  --md-typeset-a-color: #2f6fed;
+}
+[data-md-color-scheme="slate"] { --md-typeset-a-color: #7aa7ff; }
+.md-banner { background: #2f6fed; }
+.md-banner a { color: #fff; text-decoration: underline; }
+.author-card { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; justify-content: space-between;
+  margin-top: 2.4rem; padding: 1rem 1.2rem; border-radius: .5rem; background: #0f1b38; color: #fff; }
+.author-card strong { display: block; font-size: 1rem; }
+.author-card span { color: #cbd5e1; }
+.md-typeset .author-card a { background: #2f6fed; color: #fff; padding: .5rem 1rem; border-radius: .4rem; font-weight: 700; }
+.md-footer-meta { background: #0f1b38; }
+.md-copyright, .md-copyright a { font-size: .72rem; }
+.md-footer-meta .md-copyright a { color: #7aa7ff; font-weight: 700; }
